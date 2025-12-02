@@ -1,0 +1,8 @@
+Title: Two Dice
+
+How it works:
+
+- A random interger between 1-6 is generated twice
+- The sum of the two random intergers is added together
+- This happens 50000 times
+- The result is printed in the terminal for each possible sum
